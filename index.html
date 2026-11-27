@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Important Message 👀</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .box {
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      color: #bbb;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 16px 35px;
+      font-size: 20px;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #fff;
+      color: #111;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h1>🚨 You need to see this</h1>
+    <p>This is actually important...</p>
+
+    <button onclick="rickroll()">
+      CLICK HERE 👀
+    </button>
+  </div>
+
+  <script>
+    function rickroll() {
+      window.location.href =
+        "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+    }
+  </script>
+
+</body>
+</html>
